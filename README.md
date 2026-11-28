@@ -114,17 +114,14 @@ Include commands, logs and screenshots where useful.
 
 ## Roadmap
 
-Phase 1: Declarative setup
 1. Write the Dockerfile for the Minecraft server image.
 2. Write Kubernetes YAML manifests: Deployment/StatefulSet, Service, PVC.
 3. Validate the manifests (dry run, kubectl apply --dry-run).
-Phase 2: Local run on Linux VM
 4. Build the image.
 5. Start a local cluster (Minikube) and apply the manifests.
 6. Verify the server starts and a client connects from the VM/host.
 7. Test persistence: delete the Pod, confirm the world survives.
 8. Test recovery: kill the Pod, confirm it restarts.
-Phase 3: External access (VPS)
 9. Choose a VPS provider and plan (RAM sized for Minecraft, at least 4 GB; public IPv4).
 10. Provision the VPS (manually first; Terraform later).
 11. Harden the VPS:
