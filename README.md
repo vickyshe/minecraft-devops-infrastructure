@@ -44,7 +44,7 @@ Self-hosted Minecraft Java Edition server, built step by step with DevOps toolin
 
 ## Stage details
 
-### 2–3. Image and local run (Podman)
+### 2,3. Image and local run (Podman)
 1. Write a Dockerfile based on an official image with a JRE.
 2. Install the official Minecraft server software.
 3. Build the image with Podman.
